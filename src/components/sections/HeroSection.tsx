@@ -16,7 +16,7 @@ export default function HeroSection() {
                 </h1>
 
                 <p className="sk-hero__subtitle">
-                    Calling all designers, artists and agencies! We made Kazectic for you.
+                    Calling all designers, artists and agencies! We made Skynetic for you.
                 </p>
             </div>
 

@@ -8,10 +8,14 @@ body {
     width: 100%;
     min-height: 100%;
     background: #232322;
+    overflow-x: hidden;
 }
 
 body {
     overflow-x: hidden;
+}
+html {
+    scroll-behavior: smooth;
 }
 
 @theme inline {
@@ -462,7 +466,7 @@ body {
 
 .sk-hero__scroll {
     position: absolute;
-    bottom: 22px;
+    bottom: 50px;
     left: 50%;
     z-index: 8;
     display: flex;
