@@ -21,16 +21,30 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({
-  children,
+    children
 }: Readonly<{
-  children: React.ReactNode;
+    children: React.ReactNode;
 }>) {
-  return (
-    <html
-      lang="en"
-      className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", inter.variable)}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
-    </html>
-  );
+    return (
+        <html
+            lang="en"
+            className={cn(
+                "h-full",
+                "antialiased",
+                geistSans.variable,
+                geistMono.variable,
+                "font-sans",
+                inter.variable
+            )}
+        >
+            <head>
+                <link rel="preconnect" href="https://orkan.qodeinteractive.com" />
+                <link rel="dns-prefetch" href="https://orkan.qodeinteractive.com" />
+            </head>
+
+            <body className="min-h-full flex flex-col">
+                {children}
+            </body>
+        </html>
+    );
 }

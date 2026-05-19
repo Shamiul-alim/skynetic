@@ -36,8 +36,8 @@ export default function AboutSection() {
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.04),rgba(0,0,0,0.12)_78%)]" />
 
             <div className="relative z-10 mx-auto flex min-h-screen w-full max-w-[1440px] items-center px-6 py-20 sm:px-10 lg:px-16">
-                <div className="grid w-full grid-cols-1 items-center gap-10 lg:grid-cols-[1fr_360px]">
-                    <div className="pt-16 lg:pl-[20%] lg:pt-0">
+                <div className="grid w-full grid-cols-1 items-center gap-6 lg:grid-cols-[1fr_360px]">
+                    <div className="pt-16 lg:pl-[3%] lg:pt-0">
                         <p className="mb-8 max-w-[420px] text-[11px] font-medium uppercase tracking-[0.32em] text-white/75">
                             About Skynetic
                         </p>
@@ -62,7 +62,7 @@ export default function AboutSection() {
                         </div>
                     </div>
 
-                    <aside className="hidden justify-self-end lg:block">
+                    <aside className="hidden lg:block">
                         <div className="space-y-7 text-[12px] font-medium uppercase tracking-[-0.03em] text-white">
                             <div>
                                 <p className="text-white/95">Creative Fields</p>
