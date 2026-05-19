@@ -22,7 +22,7 @@ type SkyneticIntroLoaderProps = {
 };
 
 const MIN_LOADING_TIME = 520;
-const HERO_REVEAL_DELAY = 4050;
+const HERO_REVEAL_DELAY = 3850;
 const INTRO_ANIMATION_TIME = 4350;
 const INTRO_EXIT_TIME = 780;
 
@@ -146,7 +146,7 @@ export default function SkyneticIntroLoader({ onFinish,onHeroReveal }: SkyneticI
             });
             heroRevealTimer = window.setTimeout(() => {
                 onHeroReveal();
-            }, 2450);
+            }, HERO_REVEAL_DELAY);
 
             leaveTimer = window.setTimeout(() => {
                 setIsLeaving(true);
